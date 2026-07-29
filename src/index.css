@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-50: #F0F4F9;
+  --color-navy-100: #E1E9F3;
+  --color-navy-200: #C3D3E7;
+  --color-navy-300: #A5BDDC;
+  --color-navy-400: #6A92C5;
+  --color-navy-500: #3067AF;
+  --color-navy-600: #255190;
+  --color-navy-700: #1E3063;
+  --color-navy-800: #17244B;
+  --color-navy-900: #0F1833;
+
+  --color-beige-50: #FAF7F2;
+  --color-beige-100: #F6F1E8;
+  --color-beige-200: #ECE3D4;
+  --color-beige-300: #E2D5C0;
+  --color-beige-400: #CDBA98;
+  --color-beige-500: #B89F70;
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --shadow-card: 0 2px 8px -1px rgba(30, 48, 99, 0.06), 0 1px 4px -1px rgba(30, 48, 99, 0.04);
+  --shadow-card-hover: 0 12px 24px -4px rgba(30, 48, 99, 0.12), 0 4px 8px -2px rgba(30, 48, 99, 0.06);
+}
+
+@layer base {
+  body {
+    background-color: #F6F1E8;
+    color: #1E293B;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom scrollbar styling for dense marketplace view */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F1E8;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
